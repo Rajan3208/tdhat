@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "cors": "^2.8.5",
+    "date-and-time": "^4.0.2",
+    "express": "^5.1.0"
+  }
+}
